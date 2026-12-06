@@ -9,5 +9,6 @@ python starter_code.py
 ```
 
 ## Companion Resources
-* **YouTube Channel:** https://youtube.com
-* **Gumroad Store (Free Cheat Sheet & Colab Pack):** https://gumroad.com
+* **YouTube Channel:** [https://youtube.com](https://youtu.be/bkpQCVyK8Fg)
+* **Gumroad Store (Free Cheat Sheet & Colab Pack):** siriusailab.gumroad.com/l/positional-encoding-cheatsheet
+• **Complete Interactive Colab Notebook + Solution Pack:** siriusailab.gumroad.com/l/positional-encoding-pack
