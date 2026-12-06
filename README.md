@@ -11,4 +11,4 @@ python starter_code.py
 ## Companion Resources
 * **YouTube Channel:** [Watch on youtube](https://youtu.be/bkpQCVyK8Fg)
 * **Gumroad Store (Free Cheat Sheet & Colab Pack):** [Go to Gumroad](siriusailab.gumroad.com/l/positional-encoding-cheatsheet)
-• **Complete Interactive Colab Notebook + Solution Pack:** [Get companion pack](siriusailab.gumroad.com/l/positional-encoding-pack)
+* **Complete Interactive Colab Notebook + Solution Pack:** [Get companion pack](siriusailab.gumroad.com/l/positional-encoding-pack)
